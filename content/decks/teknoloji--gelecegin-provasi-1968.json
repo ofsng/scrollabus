@@ -1,0 +1,39 @@
+{
+ "id": "teknoloji--gelecegin-provasi-1968",
+ "category": "teknoloji",
+ "title": "Geleceğin Provası: 1968",
+ "cards": [
+  {
+   "title": "Geleceğin Provası",
+   "text": "Tarih 9 Aralık 1968. San Francisco'daki Kongre Merkezi'nde yaklaşık bin bilgisayar uzmanı toplanmıştı. Sahnedeki 43 yaşındaki Douglas Engelbart, başındaki özel kulaklık ve elindeki ahşap kutuyla izleyicileri karşıladı. Bilgisayarların delikli kartlarla yönetildiği bir çağda, ekrandaki imlecin bu ilkel fareyle masada serbestçe kaydırılması salondaki herkesi hayrete düşürdü."
+  },
+  {
+   "title": "Tüm Demoların Anası",
+   "text": "Bu 90 dakikalık sunum bilişim tarihine 'Tüm Demoların Anası' olarak geçti. Engelbart ve Stanford Araştırma Enstitüsü (SRI) ekibi, modern dijital dünyanın temel yapı taşlarını canlı sundu: pencereler, köprü metinler (hiperlink), kelime işlemci, eşzamanlı belge düzenleme ve yaklaşık 50 kilometre uzaktaki laboratuvarla yapılan görüntülü konferans tek seansta sergilendi."
+  },
+  {
+   "title": "Zihinsel Bir Protez",
+   "text": "1960'larda bilgisayarlar askeri hesaplar ve bordrolar için kullanılan hantal anaçatılardan ibaretti. Engelbart'ın amacı ise donanımı hızlandırmaktan öte, insan zihninin karmaşık sorunları çözme yetisini artırmaktı. 1962 tarihli kuramsal metninde bilgisayarı bilişsel bir ortak olarak kurguladı; teknoloji insanı ikame etmek yerine onun düşünme kapasitesini büyütmeliydi."
+  },
+  {
+   "title": "Ahşap Bir Kutunun Doğuşu",
+   "text": "Vizyonun somut simgesi olan fare, ekrandaki veriyi hızla işaretleme ihtiyacından doğdu. Başmühendis Bill English'in yardımıyla hazırlanan ilk prototip; birbirine dik iki metal tekerlek barındıran oyulmuş bir ahşap bloktu. Kablosu arkadan çıktığı için laboratuvarda kuyruğu olan bir fareye benzetilen bu aygıt, zamanla tüm dünyada kabul gören resmi adına kavuştu."
+  },
+  {
+   "title": "Kolektif Aklın Ağı",
+   "text": "Sahnede tanıtılan NLS (oN-Line System), kolektif zekâyı organize etmeyi hedefleyen bütüncül bir ortamdı. Araştırmacıların aynı belge üzerinde uzaktan eşzamanlı çalışmasına ve referansları köprülerle bağlamasına olanak tanıyordu. Bu kurgu, yaklaşık yirmi yıl sonra Tim Berners-Lee'nin World Wide Web'i geliştirirken yararlanacağı hipermetin yapısının ilk çalışan modeliydi."
+  },
+  {
+   "title": "Zamanının Çok Ötesinde",
+   "text": "Sunum ayakta alkışlansa da dönemin anaakım teknoloji dünyası ne gördüğünü hemen kavrayamadı. Bilgisayarların bireysel bir araca dönüşebileceğine ve kullanıcıların pencereler arasında metin düzenleyeceğine ihtimal verilmiyordu. Engelbart'ın fikirleri uzun süre geleceğe dönük bir laboratuvar deneyi olarak görüldü ve 1970'lerde projenin araştırma ödenekleri giderek daraldı."
+  },
+  {
+   "title": "Fikirlerin PARC’a Göçü",
+   "text": "Engelbart'ın ekibi 1970'lerde dağılırken bu vizyon kaybolmadı; Xerox'un kurduğu Palo Alto Araştırma Merkezi'ne (PARC) taşındı. Bill English gibi kilit araştırmacılar bu temeli Xerox Alto'ya ve modern grafik arayüze dönüştürdü. Steve Jobs'un 1979'daki PARC ziyareti ve teknolojinin Apple bilgisayarlarına uyarlanmasıyla, 1968'deki prototip nihayet kitlesel pazara ulaştı."
+  },
+  {
+   "title": "Bitmemiş Bir Arayış",
+   "text": "Bugün pencereler arasında dolaşırken ve ortak belgelerde çalışırken Engelbart'ın 1968'de kurduğu dünyayı yaşıyoruz. Oysa Engelbart, buluşlarının yalnızca eğlence ve ticari tüketime hapsedilmesinden hep endişe duydu. Asıl hedefi, insanlığın küresel krizleri aşmasını sağlayacak bir kolektif zekâ altyapısıydı. Araçlarımız hızlandı ve küçüldü; ancak bu felsefi hedef hâlâ tamamlanmayı bekliyor."
+  }
+ ]
+}
