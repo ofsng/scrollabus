@@ -1,0 +1,37 @@
+{
+ "id": "kisisel-gelisim--odulun-gizli-bedeli",
+ "category": "kisisel-gelisim",
+ "title": "Ödülün Gizli Bedeli",
+ "cards": [
+  {
+   "title": "Soma Küpü Bilmecesi",
+   "text": "1969 yılında psikolog Edward Deci, Carnegie Mellon Üniversitesi'ndeki laboratuvarında Soma küpüyle bir deney tasarladı. Piet Hein'ın geliştirdiği bu üç boyutlu mekanik bulmaca, parçaları birleştirerek farklı şekiller oluşturmayı gerektiren zihin açıcı bir oyundu. Deci, insanların dışarıdan hiçbir teşvik olmadan, sadece saf merak ve oyun zevkiyle bu küple saatlerce vakit geçirebildiğini fark etmişti."
+  },
+  {
+   "text": "Deci, içsel motivasyonun sınırlarını ölçmek için üniversite öğrencilerini iki gruba ayırdı. Katılımcılar üç gün boyunca karmaşık şekilleri çözmeye çalıştı. İkinci seansta deney grubuna çözdükleri her bulmaca için bir dolar (o dönem için kayda değer bir miktar) ödenirken, kontrol grubuna hiçbir ödül vaat edilmedi. Asıl kritik gözlem ise seansın tam ortasındaki mola anında gerçekleşti."
+  },
+  {
+   "title": "Yalnız Kalan Zihin",
+   "text": "Deci, \"Sonuçları bilgisayara işlemem gerek\" bahanesiyle odadan çıkıp denekleri sekiz dakika yalnız bıraktı. Masada küplerin yanı sıra güncel dergiler de vardı. Tek yönlü aynanın ardından yapılan gözlem çarpıcıydı: Para vaat edilmeyenler molada küpleri çözmeyi sürdürürken, ödül alanlar bulmacayı hemen bırakmış, zamanlarını dergi okuyarak geçirmeyi tercih etmişti."
+  },
+  {
+   "title": "Çizim Yapan Çocuklar",
+   "text": "Bu olgu tekil bir bulgu değildi. 1973'te Mark Lepper ve ekibi, benzer bir deneyi anaokulu çocuklarıyla gerçekleştirdi. Çizim yapmayı seven çocuklar üç gruba ayrıldı. İlk gruba resim çizerlerse süslü bir \"İyi Oyuncu Ödülü\" verileceği söylendi. İkinci gruba aynı ödül önceden haber verilmeden sürpriz olarak sunuldu. Üçüncü gruba ise hiçbir karşılık vaat edilmedi."
+  },
+  {
+   "text": "Yaklaşık iki hafta sonra serbest oyun saatinde yapılan gözlemler çarpıcıydı. Ödül vadedilen çocuklar çizim masasına artık çok daha az uğruyor, çizdiklerinde ise özensiz karalamalar yapıyordu. Beklenmedik bir ödül alanlar ile hiç ödül almayanlar ise ilk günkü heyecanlarını koruyordu. Ödül beklentisi, etkinliğin içindeki saf yaratıcı neşeyi zedelemişti."
+  },
+  {
+   "title": "Aşırı Gerekçelendirme",
+   "text": "Psikolojide bu durum \"aşırı gerekçelendirme etkisi\" olarak bilinir. İnsan kendiliğinden zevk aldığı bir eylem için dışsal bir ödül (not, para, prim ya da övgü) almaya başladığında, zihin eylemin amacını yeniden yorumlar. \"Bunu yapıyorum çünkü seviyorum\" düşüncesi, \"Bunu yapıyorum çünkü karşılığında bir şey alıyorum\" inancına evrilir. Ödül kesildiği an eylem de hızla terk edilir."
+  },
+  {
+   "title": "Özerkliğin Kaybı",
+   "text": "Edward Deci ve Richard Ryan, bu gözlemleri Öz-Belirleme Teorisi ile sistemleştirdi. İnsan davranışı salt biyolojik dürtüler ya da dış koşullanmalarla açıklanamazdı; özerklik, yetkinlik ve aidiyet gibi temel psikolojik ihtiyaçlara dayanıyordu. Dışsal bir havuç sunulduğunda kişi kontrol edildiğini hisseder; özerklik algısı zedelenir ve içsel merak yerini mekanik bir işe bırakır."
+  },
+  {
+   "title": "Modern Dünyanın Havuçları",
+   "text": "Günümüzde okullardan iş yerlerine kadar pek çok sistem, davranışçı psikolojinin ödül mekanizmaları üzerine kuruludur. Dijital beğeniler, performans primleri ve puanlar insanı sürekli bir dış uyaran döngüsüne hapseder. Oysa araştırmalar; yaratıcılık, derin odaklanma ve karmaşık problem çözme gerektiren alanlarda dış ödüllerin içsel tutkuyu törpülediğini net biçimde gösteriyor."
+  }
+ ]
+}
