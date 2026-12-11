@@ -1,0 +1,39 @@
+{
+ "id": "verimlilik--supermarketten-fabrikaya-taiichi-ohno-ve-israfin-anatomisi",
+ "category": "verimlilik",
+ "title": "Süpermarketten Fabrikaya: Taiichi Ohno ve İsrafın Anatomisi",
+ "cards": [
+  {
+   "title": "Raflardaki Boşluk",
+   "text": "1956 sonbaharında Toyota yöneticisi Taiichi Ohno, ABD ziyaretinde Detroit'teki devasa Ford fabrikalarından çok Amerikan süpermarketlerinden etkilendi. Müşteri raftan ürün aldığında açılan boşluk arkadaki ürünle doluyor, görevli yalnızca eksilen kadarını depodan getiriyordu. Ohno, bu tüketim odaklı çekme mantığını otomotiv üretimine taşımaya karar verdi."
+  },
+  {
+   "title": "Büyük Üretimin Çıkmazı",
+   "text": "O dönem sanayi dünyası Ford'un kitle üretimi doktrinine bağlıydı: Kesintisiz ve yüksek hacimli üretimle parça başı maliyeti düşürmek. Ancak savaş sonrası Japonya'sının ne devasa depolar kuracak sermayesi ne de binlerce standart aracı hızla tüketecek bir iç pazarı vardı. Toyota için pazar talebi olmadan üretilen her fazla araç doğrudan batmak demekti."
+  },
+  {
+   "title": "Ohno'nun Yedi Düşmanı",
+   "text": "Ohno, fabrikadaki en büyük yanılgının boş durmaktan korkmak olduğunu gördü ve sistemi kemiren kayıpları 'Muda' yani israf kavramıyla tanımladı. Aşırı üretim, bekleme, gereksiz taşıma, aşırı işleme, atıl stok, lüzumsuz hareket ve kusurlu imalat; akışı felç eden ve derhal ortadan kaldırılması gereken yedi temel israf türü olarak sınıflandırıldı."
+  },
+  {
+   "title": "En Tehlikeli İsraf",
+   "text": "Yedi israfın en tehlikelisi aşırı üretimdi; çünkü diğer bütün kusurları görünmez kılıyordu. Depolar ağzına kadar yarı mamulle dolu olduğunda, kalıptaki bir çatlak ya da montajdaki bir milimetrelik kayma haftalarca fark edilmeden tekrarlanabiliyordu. Ohno, nehrin suyunu bilinçli olarak çekip dipteki sivri kayaları açığa çıkarmayı hedefliyordu."
+  },
+  {
+   "title": "Bir Karton Parçasının Gücü",
+   "text": "Süpermarket mantığını atölyeye uyarlamak için Ohno, 1950'lerden itibaren kademeli olarak 'Kanban' adı verilen görsel sinyal sistemini geliştirdi. Japonca 'tabela' veya 'kart' anlamına gelen bu düzenek, sonraki aşamanın ihtiyaç duyduğu parçayı bir önceki adımdan talep ettiği bir çekme modeliydi. Yetki kartı gelmeden hatta tek bir vida bile takılmıyordu."
+  },
+  {
+   "title": "Bütün Hattı Durduran İp",
+   "text": "Ohno'nun üretim kültürüne kazandırdığı bir diğer kritik yenilik 'Andon ipi'ydi. Sıradan bir montaj işçisi dahi bir kusur fark ettiğinde ipi çekerek üretim hattını durdurma yetkisine sahipti. Klasik fabrikalarda hattı durdurmak ağır bir ceza gerekçesiyken, Toyota'da hatayı biriktirmeyip kaynağında anında çözmenin en saygın ve vazgeçilmez yöntemiydi."
+  },
+  {
+   "title": "Küresel Krizin Kanıtı",
+   "text": "1973 petrol krizi patlak verdiğinde kitle üretimi yapan devler şişen stok maliyetleriyle sarsılırken, Toyota bu felsefe sayesinde kârlılığını koruyarak öne çıktı. Krizde kanıtlanan bu başarı, Batı'da sonradan 'Yalın Üretim' adını alacak ve yazılımdan sağlık sektörüne kadar tüm dünyaya yayılacak yeni bir yönetim paradigmasının doğuşunu belgeledi."
+  },
+  {
+   "title": "Hız Değil, Uyum",
+   "text": "Bugün dijital iş akışlarında ve yazılım süreçlerinde kullanılan çevik panolar, Ohno'nun süpermarket raflarında gördüğü sade ilkeye dayanır. Verimlilik, insanları veya makineleri durmaksızın çalıştırmakla ölçülmez; asıl başarı, akışı boğan fazlalıkları ayıklamak ve her işi ancak bir sonraki aşama gerçekten talep ettiğinde başlatabilmektir."
+  }
+ ]
+}
