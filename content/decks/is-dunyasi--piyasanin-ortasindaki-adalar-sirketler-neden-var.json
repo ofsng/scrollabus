@@ -1,0 +1,35 @@
+{
+ "id": "is-dunyasi--piyasanin-ortasindaki-adalar-sirketler-neden-var",
+ "category": "is-dunyasi",
+ "title": "Piyasanın Ortasındaki Adalar: Şirketler Neden Var?",
+ "cards": [
+  {
+   "title": "Piyasanın Bittiği Yer",
+   "text": "Klasik iktisat teorisine göre serbest piyasa, kaynakları dağıtmanın en etkin yoludur; fiyatlar arz ve talebe göre kendiliğinden dengelenir. Oysa bir fabrikanın ya da ofisin kapısından içeri girdiğiniz an bu piyasa mekanizması durur. İçeride kimse birbiriyle fiyat pazarlığı yapmaz; çalışanlar yöneticinin talimatıyla hareket eder. Eğer serbest piyasa bu kadar etkinse, neden şirket denen hiyerarşik yapılara ihtiyaç duyarız?"
+  },
+  {
+   "title": "Burslu Bir Öğrencinin Seyahati",
+   "text": "Bu çelişkiyi 1931'de Londra Ekonomi Okulu öğrencisi olan 21 yaşındaki Ronald Coase fark etti. Kazandığı seyahat bursuyla Büyük Buhran döneminde ABD'ye giden Coase, Detroit'teki otomotiv tesislerini ve büyük işletmeleri gezdi. Dönemin iktisatçıları şirketleri kapalı birer kara kutu gibi görüyordu. Coase ise doğrudan fabrika yöneticilerine şu soruyu soruyordu: Neden her işi açık piyasadan satın almıyorsunuz?"
+  },
+  {
+   "title": "Görünmeyen Masraflar",
+   "text": "Coase, piyasayı kullanmanın da bir maliyeti olduğunu gördü. Bir işi dışarıya yaptırmak için güvenilir tedarikçi aramak, fiyat araştırması yapmak, sözleşme hazırlamak ve işi denetlemek gerekiyordu. Coase, iktisat yazınına damga vuran bu harcamalara 'işlem maliyetleri' adını verdi. Bazen piyasada sözleşme yapıp süreci takip etmenin maliyeti, o işin kendi üretim bedelinden çok daha yüksek çıkabiliyordu."
+  },
+  {
+   "title": "Doğanın Kanunu: Şirket",
+   "text": "Coase'un 1937'de yayımladığı 'Firmanın Doğası' adlı çığır açan makalesi tam da bu temele dayanıyordu. Şirketler, piyasanın işlem maliyetlerinden kaçınmak amacıyla kurulan adacıklardı. Bir muhasebeciyle her işlem için ayrı sözleşme yapmak yerine ona sabit maaş verip istihdam etmek, piyasayı askıya alarak zaman ve kaynak kazandırıyordu. Şirket içi otorite, böylece piyasa fiyatının yerini alıyordu."
+  },
+  {
+   "title": "Büyümenin Sınırları",
+   "text": "Fakat şirket içi örgütlenmenin de bir sınırı vardı. Bir şirket büyüyüp çalışan sayısını artırdıkça, şirket içi denetim ve bürokrasi maliyetleri tırmanıyordu. Coase'a göre şirketin sınırı, bir işi içeride organize etmenin maliyeti ile onu dışarıdaki serbest piyasadan temin etmenin maliyetinin eşitlendiği noktada çiziliyordu. Şirketlerin büyüklüğünü yöneticilerin hırsı değil, bu hassas maliyet dengesi belirliyordu."
+  },
+  {
+   "title": "Altmış Yıl Sonra Gelen Nobel",
+   "text": "1937'de yayımlanan makale, uzun yıllar boyunca akademide hak ettiği ilgiyi görmedi. Ancak 1970'lerden itibaren işlem maliyetleri yaklaşımı iktisadın merkezine yerleşti. 1931'deki saha gözlemlerinden tam altmış yıl sonra, 1991'de Ronald Coase, kurumların yapısını ve işlem maliyetlerini aydınlattığı için 80 yaşındayken Nobel Ekonomi Ödülü'ne layık görüldü."
+  },
+  {
+   "title": "Dijital Çağın Parçalanan Şirketleri",
+   "text": "Bugün Coase'un teorisi dijital dünyayı anlamak için güçlü bir anahtardır. İnternet ve yazılımlar; arama, sözleşme ve denetim gibi işlem maliyetlerini radikal biçimde düşürdü. Fiziksel varlıklara sahip dev şirketler yerine, bağımsız çalışanları bir araya getiren dijital platformların yükselişi bu yüzdendir. İşlem maliyetleri azaldıkça geleneksel şirket sınırları erimekte, piyasa adacıkları yeniden şekillenmektedir."
+  }
+ ]
+}
